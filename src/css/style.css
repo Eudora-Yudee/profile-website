@@ -1,5 +1,5 @@
-.profile-pic {
-    width: 100%;
-    max-width: 300px;
-    height: auto;
+body {
+    background-color: orangered;
+    color:black;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
